@@ -14,7 +14,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "seed": "tsx --env-file=.env db/seed.ts"
+    "seed": "tsx --env-file=.env db/seed.ts",
+    "seed-hcm": "tsx --env-file=.env db/seed-hcm.ts"
   },
   "dependencies": {
     "@elysiajs/eden": "^1.4.5",
