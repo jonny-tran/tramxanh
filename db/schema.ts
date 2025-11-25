@@ -72,6 +72,7 @@ export const stations = pgTable("stations", {
   addressDetail: text("address_detail").notNull(),
   googleMapLink: text("google_map_link"),
   suppliesNeeds: text("supplies_needs"),
+  imageUrl: text("image_url").array(),
   verified: boolean("verified").default(false),
   isActive: boolean("is_active").default(true),
 
